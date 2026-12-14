@@ -249,6 +249,15 @@
   .note-line{ font-size:11px; color:var(--brown-soft); margin-top:8px; line-height:1.7; }
   .tag-plan{ display:inline-block; background:var(--green); color:#fff; font-size:10.5px; padding:3px 10px; border-radius:12px; }
   .year-title{ font-family:'Yomogi',cursive; font-size:20px; text-align:center; margin:30px 0 12px; color:var(--brown); }
+  .cafe-note{ background:var(--ivory); border-radius:10px; padding:10px 12px; color:var(--spice) !important; font-size:12px !important; }
+  .apply-lead{ font-size:13px; color:var(--brown); line-height:1.8; margin:0 0 8px; }
+  .apply-list{ margin:0 0 14px; padding-left:22px; font-size:12.5px; color:var(--brown-soft); line-height:2; }
+  .apply-btns{ display:flex; flex-direction:column; gap:10px; margin:0 0 14px; }
+  .apply-btn{ display:block; text-align:center; text-decoration:none; background:var(--spice); color:#fff; padding:12px 10px; border-radius:24px; font-size:14px; box-shadow:0 4px 0 #9c5c1c; }
+  .apply-btn.line{ background:#4F9B5B; box-shadow:0 4px 0 #36733f; }
+  .apply-btn small{ display:block; font-size:11px; opacity:.9; margin-top:2px; }
+  .apply-btn:active{ transform:translateY(3px); box-shadow:none; }
+  .apply-notes{ margin:0; padding-left:18px; font-size:11.5px; color:var(--brown-soft); line-height:1.9; }
   .tag-done{ display:inline-block; background:#B79A7C; color:#fff; font-size:10.5px; padding:3px 10px; border-radius:12px; }
   .tag-open{ display:inline-block; background:var(--spice); color:#fff; font-size:10.5px; padding:3px 10px; border-radius:12px; }
   .detail-list{ margin:0; padding-left:18px; font-size:11.5px; color:var(--brown-soft); line-height:1.9; }
@@ -279,7 +288,7 @@
     <span class="header-tagline hand">真心とくつろぎを</span>
   </div>
   <div class="header-right">
-    <a class="book-btn" href="https://poka-terrace-yoyaku.vercel.app/" target="_blank" rel="noopener">ご予約</a>
+    <a class="book-btn" href="https://poka-terrace-yoyaku.vercel.app/" target="_blank" rel="noopener">カフェのご予約</a>
     <button class="burger" id="burgerBtn" aria-label="menu"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -287,11 +296,12 @@
 <div class="scrim" id="scrim"></div>
 <nav class="drawer" id="drawer">
   <a href="index.html">トップページへ戻る</a>
+  <a href="#apply">お申込み方法</a>
   <a href="#schedule">年間スケジュール（2027年）</a>
   <a href="#record">2026年の実施記録</a>
   <a href="#rules">定員・申込みルール</a>
   <a href="#host">主催者募集</a>
-  <a class="drawer-book" href="https://poka-terrace-yoyaku.vercel.app/" target="_blank" rel="noopener">ご予約はこちら</a>
+  <a class="drawer-book" href="https://poka-terrace-yoyaku.vercel.app/" target="_blank" rel="noopener">カフェのご予約はこちら</a>
 </nav>
 
 <main>
@@ -304,6 +314,32 @@
     <div class="intro-box">
       <p>開催は2月〜9月の、毎月最終週の火曜・水曜です。</p>
       <p>ワークショップと料理教室は、毎月火曜・水曜で入れ替わります。「今月は何をやってたっけ？」と迷わないよう、下の年間スケジュールでいつでも確認いただけます。</p>
+      <p class="cafe-note">※ページ上の「カフェのご予約」ボタンは、お食事・お茶の席のご予約用です。ワークショップ・料理教室のお申込みとは別のものです。</p>
+    </div>
+  </section>
+
+  <section id="apply" class="reveal">
+    <h2 class="section-title">お申込み方法</h2>
+    <p class="section-sub">HOW TO APPLY</p>
+    <div class="rule-card">
+      <p class="apply-lead">お電話かメールで、次の4つをお知らせください。</p>
+      <ol class="apply-list">
+        <li>参加したい日と内容</li>
+        <li>お名前（複数名でお申込みの場合は、参加される全員のお名前）</li>
+        <li>人数</li>
+        <li>ご連絡先（お電話番号）</li>
+      </ol>
+      <div class="apply-btns">
+        <a class="apply-btn" href="tel:09055383688">📞 お電話<small>090-5538-3688</small></a>
+        <a class="apply-btn" href="mailto:pokaterrace@outlook.com?subject=%E3%80%90%E6%95%99%E5%AE%A4%E3%83%BBWS%E3%81%8A%E7%94%B3%E8%BE%BC%E3%81%BF%E3%80%91&body=%E5%B8%8C%E6%9C%9B%E6%97%A5%E3%83%BB%E5%86%85%E5%AE%B9%EF%BC%9A%0A%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%88%E8%A4%87%E6%95%B0%E5%90%8D%E3%81%AE%E5%A0%B4%E5%90%88%E3%81%AF%E5%85%A8%E5%93%A1%EF%BC%89%EF%BC%9A%0A%E4%BA%BA%E6%95%B0%EF%BC%9A%0A%E9%9B%BB%E8%A9%B1%E7%95%AA%E5%8F%B7%EF%BC%9A">✉️ メール<small>pokaterrace@outlook.com</small></a>
+      </div>
+      <ul class="apply-notes">
+        <li>ワークショップは先着順です。お申込みを確認して、確定のご連絡をします。</li>
+        <li>料理教室は、開催日の2週間前に締切ります。締切後に、参加の確定をご連絡します。</li>
+        <li>SNSのダイレクトメッセージは、確認が遅れることがあるため、お電話かメールでお願いします。</li>
+        <li>すでにLINEでつながっている方は、LINEのトークでもお受けします。</li>
+        <li>お電話は、早朝や夜遅い時間はご遠慮ください。</li>
+      </ul>
     </div>
   </section>
 
