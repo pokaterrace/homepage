@@ -884,8 +884,8 @@
 
 <script>
   // 空き状況の表示：Googleスプレッドシートの数字を読み込みます。
-  // 下の URL に、Apps Script のウェブアプリのURLを入れると、表示が始まります（空のあいだは何も表示されません）。
-  const STATUS_API = "";
+  // 下の URL は、Apps Script のウェブアプリのURLです（空にすると、表示は止まります）。
+  const STATUS_API = "https://script.google.com/macros/s/AKfycbyjyGvctfbXtuvhCFfbWbI-TPrvu7vu1e3pN4qW7mGp15KF3trDqozPLCtSnW-bQNlr/exec";
   if (STATUS_API) {
     fetch(STATUS_API).then(r => r.json()).then(list => {
       const map = {};
